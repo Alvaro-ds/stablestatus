@@ -1,5 +1,6 @@
 # StableStatus Data Changelog
 
+- 2026-12-03 **signal_cleared** [issuer] `8945001XWFMRUTCAK575` GLEIF: LEI registration status ISSUED (previously LAPSED). Source: https://search.gleif.org/#/record/8945001XWFMRUTCAK575 (checked 2026-12-03). _(info)_
 - 2026-11-27 **field_changed** [whitepaper] `969500OYUDADGZKCR583:254f586bccce` field=`wpLastUpdate` from=`"2025-12-24"` to=`"2026-11-13"` _(info)_
 - 2026-11-27 **field_changed** [whitepaper] `969500OYUDADGZKCR583:254f586bccce` field=`dtis` from=`["FJM594L0V","FMXXP963M","FZQ4WZNHC","T1J8XQBSD"]` to=`["8K83WVJ1T","CFNRB0HTD","FJM594L0V","FMXXP963M","FZQ4WZNHC","KMQM5KCQP","T1J8XQBSD","X12LK0QH6","ZKVM4CD31"]` _(info)_
 - 2026-11-27 **field_changed** [whitepaper] `969500OYUDADGZKCR583:959a8a9155e7` field=`wpLastUpdate` from=`"2026-09-15"` to=`"2026-11-13"` _(info)_
