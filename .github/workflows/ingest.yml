@@ -172,3 +172,11 @@ jobs:
           else
             gh issue create --title "Daily ingest failed" --label ingest-failure --body "$body"
           fi
+
+      - name: Rebuild the website
+        if: success() && github.ref == 'refs/heads/main'
+        env: 
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          test -n "$VERCEL_DEPLOY_HOOK" || { echo "VERCEL_DEPLOY_HOOK is not set"; exit 1; }
+          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
