@@ -175,7 +175,7 @@ jobs:
 
       - name: Rebuild the website
         if: success() && github.ref == 'refs/heads/main'
-        env: 
+        env:
           VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
           test -n "$VERCEL_DEPLOY_HOOK" || { echo "VERCEL_DEPLOY_HOOK is not set"; exit 1; }
