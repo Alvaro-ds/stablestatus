@@ -1,5 +1,8 @@
 # StableStatus Data Changelog
 
+- 2026-12-22 **field_changed** [issuer] `969500SGAEBRXYUAJ739` field=`commercialName` from=`null` to=`"Schuman Financial "` _(info)_
+- 2026-12-22 **field_changed** [issuer] `969500SGAEBRXYUAJ739` field=`address` from=`"9 Rue du Quatre Septembre, 75002 PARIS"` to=`"69 boulevard Haussmann, 75008 Paris, France"` _(info)_
+- 2026-12-22 **field_changed** [whitepaper] `969500SGAEBRXYUAJ739:d6caf5bcf0c5` field=`wpLastUpdate` from=`"2026-03-23"` to=`"2026-11-27"` _(info)_
 - ⚠️ 2026-12-12 **signal_added** [issuer] `6488GKH17O8XT1326F66` GLEIF: LEI registration status LAPSED (next renewal date 2026-12-10). Source: https://search.gleif.org/#/record/6488GKH17O8XT1326F66 (checked 2026-12-12). _(warning)_
 - 2026-12-03 **signal_cleared** [issuer] `8945001XWFMRUTCAK575` GLEIF: LEI registration status ISSUED (previously LAPSED). Source: https://search.gleif.org/#/record/8945001XWFMRUTCAK575 (checked 2026-12-03). _(info)_
 - 2026-11-27 **field_changed** [whitepaper] `969500OYUDADGZKCR583:254f586bccce` field=`wpLastUpdate` from=`"2025-12-24"` to=`"2026-11-13"` _(info)_

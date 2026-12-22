@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-22",
   "schemaVersion": 1,
   "sources": [
     {
       "url": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
-      "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2",
-      "fetchedAt": "2026-11-27T16:37:59.534Z",
+      "sha256": "a6aac107d662478324f4076e30bf68dba8383995d28d86b9f21a5111af6ecf89",
+      "fetchedAt": "2026-12-22T20:01:52.663Z",
       "retrieval": "http"
     }
   ],
