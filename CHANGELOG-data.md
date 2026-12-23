@@ -1,5 +1,6 @@
 # StableStatus Data Changelog
 
+- ⚠️ 2026-12-23 **signal_added** [issuer] `984500DB91E5A48E7F26` GLEIF: LEI registration status LAPSED (next renewal date 2026-12-22). Source: https://search.gleif.org/#/record/984500DB91E5A48E7F26 (checked 2026-12-23). _(warning)_
 - 2026-12-22 **field_changed** [issuer] `969500SGAEBRXYUAJ739` field=`commercialName` from=`null` to=`"Schuman Financial "` _(info)_
 - 2026-12-22 **field_changed** [issuer] `969500SGAEBRXYUAJ739` field=`address` from=`"9 Rue du Quatre Septembre, 75002 PARIS"` to=`"69 boulevard Haussmann, 75008 Paris, France"` _(info)_
 - 2026-12-22 **field_changed** [whitepaper] `969500SGAEBRXYUAJ739:d6caf5bcf0c5` field=`wpLastUpdate` from=`"2026-03-23"` to=`"2026-11-27"` _(info)_

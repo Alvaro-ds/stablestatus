@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:01:52.953Z",
+  "generatedAt": "2026-12-23T13:45:01.329Z",
   "issuers": [
     {
       "lei": "213800W1NGBLERUS6M39",
@@ -18,7 +18,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": null,
         "dnb": null
       }
@@ -49,7 +49,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -70,7 +70,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -101,7 +101,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -122,7 +122,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -164,7 +164,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -185,7 +185,7 @@
         "note": "Registered as an exempt e-money institution in the EBA PSD2 register; not counted as a licence (L2)"
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -206,7 +206,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -248,7 +248,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -269,7 +269,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": null,
         "dnb": null
       }
@@ -301,7 +301,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -322,9 +322,9 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
-        "dnb": "2026-12-22T20:01:52.953Z"
+        "dnb": "2026-12-23T13:45:01.329Z"
       }
     },
     {
@@ -343,9 +343,9 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
-        "dnb": "2026-12-22T20:01:52.953Z"
+        "dnb": "2026-12-23T13:45:01.329Z"
       }
     },
     {
@@ -385,9 +385,9 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
-        "dnb": "2026-12-22T20:01:52.953Z"
+        "dnb": "2026-12-23T13:45:01.329Z"
       }
     },
     {
@@ -406,9 +406,9 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
-        "dnb": "2026-12-22T20:01:52.953Z"
+        "dnb": "2026-12-23T13:45:01.329Z"
       }
     },
     {
@@ -427,7 +427,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -470,7 +470,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -491,7 +491,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -522,7 +522,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": null,
         "dnb": null
       }
@@ -543,7 +543,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": null,
         "dnb": null
       }
@@ -564,7 +564,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": null,
         "dnb": null
       }
@@ -585,7 +585,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -606,7 +606,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -627,7 +627,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -648,7 +648,7 @@
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
@@ -656,7 +656,7 @@
     {
       "lei": "984500DB91E5A48E7F26",
       "levels": {
-        "L1": "confirmed",
+        "L1": "inactive",
         "L2": "confirmed",
         "L3": null
       },
@@ -669,17 +669,28 @@
           "otherValue": "HARMONIIE",
           "otherSourceType": "gleif",
           "otherSourceUrl": "https://api.gleif.org/api/v1/lei-records?filter[lei]=213800W1NGBLERUS6M39,2549003QDNZWASSSCY31,254900MVWQXMF77YZP65,254900VUR90QF0G3T387,254900XFMACGD0L7AI73,2594008EL5UN8RIA8P23,315700IJDQF91J9C8B68,3912007G8L8CD3HFIV26,48510062OP64BYKPNO22,549300V4H4USWZUCE073,6488GKH17O8XT1326F66,72450039GAIN4MNI4V12,7245008P1HPUPVM7XL94,724500GVWT7QULV8CR59,724500LOOWQMIDXTS391,743700KYSSTKZYGEUF50,875500AX7AO0XVYSQD64,8945001XWFMRUTCAK575,96950023SCR9X9F3L662,9695002I9DJHZ3449O66,969500FX8K40ZDW4F377,969500OYUDADGZKCR583,969500SGAEBRXYUAJ739,984500A64C0EA64BC554,984500AA0OCA9CE0D796,984500DB91E5A48E7F26&page[size]=100",
-          "evidenceId": "432fcab80642ceaaaaeec03955bc64be28a81798f76996f1d710f8075627b972"
+          "evidenceId": "efb944adec863642bada2a24640c9151c6b241d5ff44998f023c8ba5c5e7bd0a"
         }
       ],
-      "signals": [],
+      "signals": [
+        {
+          "kind": "lei_lapsed",
+          "severity": "warning",
+          "observed": {
+            "registration.status": "LAPSED"
+          },
+          "sourceType": "gleif",
+          "sourceUrl": "https://api.gleif.org/api/v1/lei-records?filter[lei]=213800W1NGBLERUS6M39,2549003QDNZWASSSCY31,254900MVWQXMF77YZP65,254900VUR90QF0G3T387,254900XFMACGD0L7AI73,2594008EL5UN8RIA8P23,315700IJDQF91J9C8B68,3912007G8L8CD3HFIV26,48510062OP64BYKPNO22,549300V4H4USWZUCE073,6488GKH17O8XT1326F66,72450039GAIN4MNI4V12,7245008P1HPUPVM7XL94,724500GVWT7QULV8CR59,724500LOOWQMIDXTS391,743700KYSSTKZYGEUF50,875500AX7AO0XVYSQD64,8945001XWFMRUTCAK575,96950023SCR9X9F3L662,9695002I9DJHZ3449O66,969500FX8K40ZDW4F377,969500OYUDADGZKCR583,969500SGAEBRXYUAJ739,984500A64C0EA64BC554,984500AA0OCA9CE0D796,984500DB91E5A48E7F26&page[size]=100",
+          "evidenceId": "efb944adec863642bada2a24640c9151c6b241d5ff44998f023c8ba5c5e7bd0a"
+        }
+      ],
       "l2": {
         "result": "confirmed",
         "reason": null,
         "note": null
       },
       "lastCheckedAt": {
-        "gleif": "2026-12-22T20:01:52.953Z",
+        "gleif": "2026-12-23T13:45:01.329Z",
         "eba": "2026-12-22T13:57:27.418Z",
         "dnb": null
       }
